@@ -1,4 +1,4 @@
-<h3>Command Permission</h3>
+<h3>Command & Permission</h3>
 <hr>
 <h3>Warp</h3>
  <table>
