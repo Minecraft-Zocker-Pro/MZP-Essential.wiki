@@ -33,7 +33,24 @@
     <td>Edit warp</td>
   </tr>
 </table> 
-
+<h3>Spawn</h3>
+ <table>
+  <tr>
+    <th>Command</th>
+    <th>Permission</th>
+    <th>Note</th>
+  </tr>
+  <tr>
+    <td>/spawn</td>
+    <td>mzp.essential.spawn</td>
+    <td>Teleport to the spawn</td>
+  </tr>
+  <tr>
+    <td>/spawn set</td>
+    <td>mzp.essential.spawn.set</td>
+    <td>Set the spawn location</td>
+  </tr>
+</table> 
 <h3>Home</h3>
  <table>
   <tr>
