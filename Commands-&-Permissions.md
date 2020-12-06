@@ -107,6 +107,21 @@
     <td>mzp.essential.teleport.coordinate</td>
     <td>Teleport to the specific location</td>
   </tr>
+  <tr>
+    <td>/tpa &#60;player&#62;</td>
+    <td>mzp.essential.teleport.request</td>
+    <td>Send a teleport request to the player</td>
+  </tr>
+  <tr>
+    <td>/tpa accept</td>
+    <td>mzp.essential.teleport.request.accept</td>
+    <td>Accept the teleport request</td>
+  </tr>
+  <tr>
+    <td>/tpa deny</td>
+    <td>mzp.essential.teleport.request.deny</td>
+    <td>Deny the teleport request</td>
+  </tr>
 </table> 
 
 <h3>General</h3>
