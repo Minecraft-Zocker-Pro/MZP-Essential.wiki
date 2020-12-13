@@ -181,4 +181,14 @@
     <td>mzp.essential.spectate</td>
     <td>Switch to the spectate mode</td>
   </tr>
+  <tr>
+    <td>/heal</td>
+    <td>mzp.essential.heal</td>
+    <td>Heal yourself</td>
+  </tr>
+  <tr>
+    <td>/heal &#60;player&#62;</td>
+    <td>mzp.essential.heal.other</td>
+    <td>Heal the target player</td>
+  </tr>
 </table> 
